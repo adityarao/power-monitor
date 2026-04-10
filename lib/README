@@ -1,0 +1,5 @@
+This directory is for private project libraries.
+PlatformIO will include any library placed here automatically.
+
+For public libraries (TFT_eSPI, ArduinoJson, etc.) use the `lib_deps`
+key in platformio.ini — do not copy them here.
